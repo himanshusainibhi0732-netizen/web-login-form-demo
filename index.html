@@ -2,37 +2,41 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Glassmorphism Login Form</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
-    <header>
+    <main class="container-wrapper">
         <div class="container">
             <h2>Login</h2>
-            <form action="">
+            <form action="#">
                 <div class="form-group">
-                    <input type="email" required>
-                    <label for="">Email</label>
-                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" id="email" required autocomplete="email">
+                    <label for="email">Email</label>
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
                 </div>
 
                 <div class="form-group">
-                    <input type="password" required >
-                    <label for="">Password</label>
-                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" id="password" required autocomplete="current-password">
+                    <label for="password">Password</label>
+                    <i class="fa-solid fa-lock" aria-hidden="true"></i>
                 </div>
                
-                <p>
-                    <input type="checkbox" >Remember Me</input>
-                     <a href="#">Forget password</a>
-                </p>
+                <div class="form-options">
+                    <label class="remember-label">
+                        <input type="checkbox" id="remember">
+                        <span>Remember Me</span>
+                    </label>
+                    <a href="#" class="forgot-link">Forgot password?</a>
+                </div>
 
-                <button id="box">Login </button>
-                <p>Don't have a account? <a href="#">Register</a></p>
+                <button type="submit" id="box">Login</button>
+                
+                <p class="register-text">Don't have an account? <a href="#">Register</a></p>
             </form>
         </div>
-    </header>
+    </main>
 </body>
 </html>
